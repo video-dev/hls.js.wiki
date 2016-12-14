@@ -17,6 +17,7 @@ bi weekly discuss roadmap / branches, contribution guidelines and strategy, test
 
  - v0.5.x : stable, under maintenance mode, used in prod @ Dailymotion
  - v0.6.x : bugfixing, optimizations, alt-audio / live, A/B tested @ Dailymotion
+
  - in progress : 
   - progressive parsing (https://github.com/dailymotion/hls.js/pull/783)
   - JWPlayer bugfixes/improvements
