@@ -1,0 +1,60 @@
+# Minutes: Dec 14th
+
+#### Attendees:
+
+As hls.js starts to be widely used outside of Dailymotion, and as external contributions are growing, we agreed that it would make sense to setup a call on which we could sync altogether on hls.js related topics
+
+### introductions
+  Name/Company/Projects in which you are using hls.js
+
+### scope of the call
+  bi weekly discuss roadmap / branches, contribution guidelines and strategy, testing, others ?
+
+
+### roadmap / branches
+ - v0.5.x : stable, under maintenance mode, used in prod @ Dailymotion
+ - v0.6.x : bugfixing, optimizations, alt-audio / live, A/B tested @ Dailymotion
+ - in progress : 
+  - progressive parsing (https://github.com/dailymotion/hls.js/pull/783)
+  - JWPlayer bugfixes/improvements
+  - WebVTT ?
+  
+ - wish list : 
+  - HLS+fmp4 clear
+  - HLS+fmp4 CENC/DRM
+  - others ?
+ 
+### contributions
+
+#### issues
+currently using Github issue template + tags to filter issues
+i am almost alone to handle issues.
+not scalable, need to find a way to share the work here.
+
+#### pull request
+
+ - standard github review
+ - setup a pull request template ?
+
+target branch : 
+
+ - maintenance and master for issues
+ - master for new features
+
+PR for issues to be merged on maintenance, and master (if applicable)
+PR for new features to be merged on master
+
+
+#### release planning
+responsive to community contributions vs roadmap ?
+
+### communications means
+ Github / Slack / others ?
+
+### testing / coverage
+
+Travis / saucelabs 
+  -  unit tests using mocha
+  -  functional test using saucelabs (Windows 10 and OS X, with Chrome,FF, Edge and Safari 9.0)
+-  reliability issues
+-  test streams
