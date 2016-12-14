@@ -15,50 +15,50 @@ bi weekly discuss roadmap / branches, contribution guidelines and strategy, test
 
 ### roadmap / branches
 
- - v0.5.x : stable, under maintenance mode, used in prod @ Dailymotion
- - v0.6.x : bugfixing, optimizations, alt-audio / live, A/B tested @ Dailymotion
+ * v0.5.x : stable, under maintenance mode, used in prod @ Dailymotion
+ * v0.6.x : bugfixing, optimizations, alt-audio / live, A/B tested @ Dailymotion
 
- - in progress : 
-  - progressive parsing (https://github.com/dailymotion/hls.js/pull/783)
-  - JWPlayer bugfixes/improvements
-  - WebVTT ?
+ * in progress : 
+  ** progressive parsing (https://github.com/dailymotion/hls.js/pull/783)
+  ** JWPlayer bugfixes/improvements
+  ** WebVTT ?
   
- - wish list : 
-  - HLS+fmp4 clear
-  - HLS+fmp4 CENC/DRM
-  - others ?
+ * wish list : 
+  ** HLS+fmp4 clear
+  ** HLS+fmp4 CENC/DRM
+  ** others ?
  
 ### contributions
 
-#### issues
-currently using Github issue template + tags to filter issues
-i am almost alone to handle issues.
-not scalable, need to find a way to share the work here.
+not only bugfix + new features PR but mainly issue triage, PR review, doc improvement, testing, ...
 
 #### pull request
 
- - standard github review
- - setup a pull request template ?
+ * target both v0.6.x and master for issues ?
+ * target master for new features ?
+ * standard github review
+   ** reviewers / approver
+ * testing / non-regression
 
-target branch : 
-
- - maintenance and master for issues
- - master for new features
-
-PR for issues to be merged on maintenance, and master (if applicable)
-PR for new features to be merged on master
+#### issue triage
+currently using Github issue template + tags to filter issues
+not scalable as i am almost alone to handle issues. need to find a way to share the work here.
 
 
 #### release planning
+
 responsive to community contributions vs roadmap ?
 
+#### doc improvement
+highlight what you find is lacking
+
+#### testing / coverage
+
+ * functional test using saucelabs (Windows 10 and OS X, with Chrome,FF, Edge and Safari 9.0) but reliability issues
+ * improve coverage (browsers and functionalities)
+ * need of test streams
+
 ### communications means
- Github / Slack / others ?
-
-### testing / coverage
-
-Travis / saucelabs 
-  -  unit tests using mocha
-  -  functional test using saucelabs (Windows 10 and OS X, with Chrome,FF, Edge and Safari 9.0)
--  reliability issues
--  test streams
+ * Github
+ * Slack
+ * others ?
