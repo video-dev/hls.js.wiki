@@ -5,13 +5,16 @@
 As hls.js starts to be widely used outside of Dailymotion, and as external contributions are growing, we agreed that it would make sense to setup a call on which we could sync altogether on hls.js related topics
 
 ### introductions
-  Name/Company/Projects in which you are using hls.js
+
+Name/Company/Projects in which you are using hls.js
 
 ### scope of the call
-  bi weekly discuss roadmap / branches, contribution guidelines and strategy, testing, others ?
+
+bi weekly discuss roadmap / branches, contribution guidelines and strategy, testing, others ?
 
 
 ### roadmap / branches
+
  - v0.5.x : stable, under maintenance mode, used in prod @ Dailymotion
  - v0.6.x : bugfixing, optimizations, alt-audio / live, A/B tested @ Dailymotion
  - in progress : 
