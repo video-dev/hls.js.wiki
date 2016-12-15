@@ -1,0 +1,65 @@
+# Minutes: Dec 14th
+
+#### Attendees:
+
+As hls.js starts to be widely used outside of Dailymotion, and as external contributions are growing, we agreed that it would make sense to setup a call on which we could sync altogether on hls.js related topics
+
+### introductions
+
+ * RadiantMediaPlayer - Arnaud Leyder - hls.js v0.6.x embedded into https://www.radiantmediaplayer.com
+ * Peer5 - Shachar Zohar - hybrid P2P CDN delivery solution, overriding hls.js default xhrLoader with an hybrid CDN/P2P loader
+ * DailyMotion - Guillaume du Pontavice - Yvan Michel. hls.js v0.5.x used on Desktop browsers, AB testing v0.6.x on desktop and Android v5+, good results so far.
+
+### scope of the call
+
+bi weekly discuss roadmap / branches, contribution guidelines and strategy, testing, ...
+
+### roadmap / branches
+
+ * v0.5.x : stable, under maintenance mode, used in prod @ Dailymotion
+ * v0.6.x : bugfixing, optimizations, alt-audio / live, A/B tested @ Dailymotion. v0.6.x maintenance branch to be created soon.
+
+ * in progress : 
+  ** progressive parsing (https://github.com/dailymotion/hls.js/pull/783)
+  ** JWPlayer bugfixes/improvements
+    *** Handle gaps buffer on level switch with non self instantiating fragments @johnBartos
+    *** WebVTT
+    *** Captions in streams with discontinuities (708 & VTT) fixes on top of 0.6.13 (multiple PRs/branches require triage before we can upstream) @egreaves
+
+ * wish list : 
+  ** fix playback issues on Safari (need to find a contact @ Apple to sort this out, help needed)
+  ** HLS+fmp4 clear
+  ** HLS+fmp4 CENC/DRM
+
+### contributions
+
+contributions are not only code changes (bugfix + new features PR) but most of the time is spent on issue triage, PR review, doc improvement, testing, ...
+=> Dailymotion needs to check whether Github credentials could be added to trusted external contributors willing to help on those aspects.
+
+#### pull request
+
+ * v0.6.x and master branch should be targeted for bugfix
+ * master branch should be targeted for new features
+ * standard github review process is used
+ * whenever possible and if applicable, new unit / functional test should be added in PR
+
+#### issue triage
+currently using Github issue template + tags to filter issues
+this is not scalable as mangui is almost alone to handle issues. 
+in order to scale, we will check internally whether we could give Github credentials to hls.js project for trusted external contributors.
+
+#### release planning
+
+from the feedback received, one release per week is a good pace, and fits everybody's need.
+
+#### doc improvement
+positive feedback received, don't hesitate to highlight inconsistencies or push PR to update the doc
+
+#### testing / coverage
+
+ * functional test using saucelabs (Windows 10 and OS X, with Chrome,FF, Edge and Safari 9.0) but reliability issues
+ * improve coverage (browsers and functionalities)
+ * need of test streams
+
+### communications means
+ * Github + Slack + bi-weekly call fits the need as of today.
