@@ -8,7 +8,7 @@ Participant Access Code: 952637#
 
  * Dailymotion : Guillaume du Pontavice, Yvan Michel
  * Akamai : Dan Sparacio
- * JWPlayer : John Bartos, Eric Boyd, Chriss ?, Rob Walch
+ * JWPlayer : John Bartos, Eric Boyd, Chris Mulgannon, Rob Walch
  * Delarte : Stefano de Amici
  * Peer5 : Schachar Zohar
  * Radiant Media Player: Arnaud Leyder
@@ -33,7 +33,21 @@ performance improvement, bugfixes, multi audio track for live streams, refer to
 
 ### work in progress
   ** Dailymotion : progressive parsing (https://github.com/dailymotion/hls.js/pull/783)
-  ** JWPlayer : WebVTT support, issue with text tracks removal (to be work-arounded player side),708 bugfix, ESLint, empty manifest handling, audio without ID3 tags, LEVEL_REMOVED event
+  ** JWPlayer : 
+
+*** PR Ready:
+
+**** WebVTT support, issue with text tracks removal (to be work-arounded player side)
+**** 608/708 bugfixes
+**** ESLint 
+**** Empty manifest handling (LEVEL_REMOVED event)
+**** Improved short segment selection 
+**** Missing keyframe backtracking
+**** Audio without ID3 tags
+
+*** In progress:
+
+**** 404 manifest handling
 
   ** Akamai : Dan working on adding hls.js to http://players.akamai.com
   asking clarifications about LEVEL_SWITCH / LEVEL_LOADED events. these events are a bit misleading (Dan is looking for an event to track effective quality switch. this could be derived from FRAG_CHANGED) => a new event could be introduced to notify upon effective quality level switch
@@ -42,7 +56,7 @@ Dan planning to add support to HLS+CMAF
 
   ** Radiant Media Player : https://github.com/dailymotion/hls.js/pull/895 : removing audio only quality level when audio+video quality level exists. to be reviewed / discussed offline
 
-people brought up on the table the idea of setting up a video toolkit project (npm package) to deal with common JS helper functions needed to deal with HTML5 video. such as buffered time ranges handling,subtitling parsing (CEA-608/708/...), player size change detection .... this toolkit could be shared and used by other projects such as DASH.js for example.
+People brought up on the table the idea of setting up a video toolkit project (npm package) to deal with common JS helper functions needed to deal with HTML5 video, such as buffered time ranges handling, subtitling parsing (CEA-608/708/...), player size change detection .... this toolkit could be shared and used by other projects such as DASH.js for example.
 
 ### actions from last meeting
  ** we should be able to add credentials to trusted external contributors to dailymotion/hls.js github project
@@ -54,6 +68,9 @@ people brought up on the table the idea of setting up a video toolkit project (n
 #### release planning
   
 #### doc improvement
+ * Buffer event docs
+ * How to detect when level changes via `FRAG_CHANGED`
+ * Update error recovery docs to reflect what's used in the demo page
 
 #### testing / coverage
 
