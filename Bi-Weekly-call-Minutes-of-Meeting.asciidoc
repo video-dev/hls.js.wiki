@@ -39,6 +39,9 @@ performance improvement, bugfixes, multi audio track for live streams, refer to
   asking clarifications about LEVEL_SWITCH / LEVEL_LOADED events. these events are a bit misleading (Dan is looking for an event to track effective quality switch. this could be derived from FRAG_CHANGED) => a new event could be introduced to notify upon effective quality level switch
 Dan planning to add support to HLS+CMAF
 
+
+  ** Radiant Media Player : https://github.com/dailymotion/hls.js/pull/895 : removing audio only quality level when audio+video quality level exists. to be reviewed / discussed offline
+
 people brought up on the table the idea of setting up a video toolkit project (npm package) to deal with common JS helper functions needed to deal with HTML5 video. such as buffered time ranges handling,subtitling parsing (CEA-608/708/...), player size change detection .... this toolkit could be shared and used by other projects such as DASH.js for example.
 
 ### actions from last meeting
