@@ -2,7 +2,60 @@ https://github.com/dailymotion/hls.js/wiki/Bridge-Details[Conference Bridge Numb
 
 Participant Access Code: 952637#
 
-# Minutes: Dec 14th
+# Minutes: January 4th 2017
+
+#### Attendees:
+
+ Dailymotion : @mangui
+
+### introductions
+
+### scope of the call
+
+bi weekly discuss
+
+ * new releases
+ * work in progress
+ * actions from past meetings
+ * roadmap
+ * contribution guidelines and strategy
+ * testing, 
+
+### new releases
+performance improvement, bugfixes, multi audio track for live streams, refer to
+
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.14[v0.6.14]
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.15[v0.6.15]
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.16[v0.6.16] 
+
+### work in progress
+  ** progressive parsing (https://github.com/dailymotion/hls.js/pull/783)
+ 
+### roadmap wish list 
+  ** HLS+fmp4 clear
+  ** HLS+fmp4 CENC/DRM
+  ** JWPlayer Improvement (WebVTT, 708, others, ...)
+
+### actions from last meeting
+ ** we should be able to add credentials to trusted external contributors to dailymotion/hls.js github project
+ ** fix playback issues on Safari (recheck all Safari issues and organize a meeting with Jer Noble)
+
+#### pull request / issue triage
+  * any pending critical PR/issues ?
+
+#### release planning
+  
+#### doc improvement
+
+#### testing / coverage
+
+ * received BrowserStack credentials for testing purpose, need somebody to link it to Travis
+
+### communications means
+ * Github + Slack + bi-weekly call fits the need as of today.
+
+
+# Minutes: December 14th 2016
 
 #### Attendees:
 
