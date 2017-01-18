@@ -11,6 +11,9 @@ Participant Access Code: 952637#
  * ComCast/The Platform : Jeremy LaCivita
  * reilwis video? : John/?
 
+### update
+Comcast Technology Solutions (formerly theplatform) has an official project here to contribute to hls.js.
+
 ### new releases
 * https://github.com/dailymotion/hls.js/releases/tag/v0.6.17[v0.6.17]
 
