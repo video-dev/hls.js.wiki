@@ -26,6 +26,7 @@ any ?
 ### PR/Work in progress
 **** https://github.com/dailymotion/hls.js/pull/935[decrypt in webworker] (Dailymotion)
 **** https://github.com/dailymotion/hls.js/pull/934[generate several dists] (Dailymotion)
+**** launched HLS player at http://players.akamai.com/hls, Working on CMAF (Dan Sparacio / Akamai)
 
 ### PR Under Review
 **** https://github.com/dailymotion/hls.js/pull/922[WebVTT support + 608/708 bugfixes] (JWPlayer)
