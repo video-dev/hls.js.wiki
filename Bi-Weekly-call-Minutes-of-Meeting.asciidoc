@@ -2,6 +2,41 @@ https://github.com/dailymotion/hls.js/wiki/Bridge-Details[Conference Bridge Numb
 
 Participant Access Code: 952637#
 
+# Minutes: January 18th 2017
+
+#### Attendees
+
+ * Dailymotion : Guillaume du Pontavice, Yvan Michel
+ * ...
+
+### new releases
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.17[v0.6.17]
+
+#### update on actions from last meeting
+ * Buffer event docs => pending
+ * How to detect when level changes via `FRAG_CHANGED`  => pending
+ * Update error recovery docs to reflect what's used in the demo page  => pending
+ * playback issues on Safari : contact Jer Noble from Apple for Safari related issues => done
+ * video toolkit project => pending, long term
+ * add credentials for trusted external contributors (starting with one contributor per top companies contributing)
+
+### outstanding issues/PR
+any ?
+
+### PR/Work in progress
+**** decrypt in webworker (Dailymotion)
+**** generate several dists (Dailymotion)
+
+### PR Under Review
+**** WebVTT support + 608/708 bugfixes (JWPlayer)
+**** Empty manifest/level handling (LEVEL_REMOVED event) (JWPlayer)
+**** Improved short segment selection (JWPlayer)
+**** Missing keyframe backtracking (JWPlayer)
+**** removing audio only quality level when audio+video quality level exists (RadiantMediaPlayer) => closed
+
+#### testing / coverage
+ * didn't have time to play with BrowserStack, moving forward on Travis/Saucelabs connectivity issue
+
 # Minutes: January 4th 2017
 
 #### Attendees
