@@ -7,7 +7,9 @@ Participant Access Code: 952637#
 #### Attendees
 
  * Dailymotion : Guillaume du Pontavice, Yvan Michel
- * ...
+ * JWPlayer : John Bartos, Rob Walch
+ * ComCast/The Platform : Jeremy LaCivita
+ * reilwis video? : John/?
 
 ### new releases
 * https://github.com/dailymotion/hls.js/releases/tag/v0.6.17[v0.6.17]
@@ -20,9 +22,6 @@ Participant Access Code: 952637#
  * video toolkit project => pending, long term
  * add credentials for trusted external contributors (starting with one contributor per top companies contributing)
 
-### outstanding issues/PR
-any ?
-
 ### PR/Work in progress
 **** https://github.com/dailymotion/hls.js/pull/935[decrypt in webworker] (Dailymotion)
 **** https://github.com/dailymotion/hls.js/pull/934[generate several dists] (Dailymotion)
@@ -34,6 +33,9 @@ any ?
 **** https://github.com/dailymotion/hls.js/pull/920[Improved short segment selection] (JWPlayer)
 **** https://github.com/dailymotion/hls.js/pull/917[Missing keyframe backtracking] (JWPlayer)
 **** https://github.com/dailymotion/hls.js/pull/895[removing audio only quality level when audio+video quality level exists] (RadiantMediaPlayer) => closed
+
+### raised issues
+couple of stream specific issues raised by JWPlayer, to be checked offline.
 
 #### testing / coverage
  * didn't have time to play with BrowserStack, moving forward on Travis/Saucelabs connectivity issue
