@@ -24,15 +24,15 @@ Participant Access Code: 952637#
 any ?
 
 ### PR/Work in progress
-**** decrypt in webworker (Dailymotion)
-**** generate several dists (Dailymotion)
+**** https://github.com/dailymotion/hls.js/pull/935[decrypt in webworker] (Dailymotion)
+**** https://github.com/dailymotion/hls.js/pull/934[generate several dists] (Dailymotion)
 
 ### PR Under Review
-**** WebVTT support + 608/708 bugfixes (JWPlayer)
-**** Empty manifest/level handling (LEVEL_REMOVED event) (JWPlayer)
-**** Improved short segment selection (JWPlayer)
-**** Missing keyframe backtracking (JWPlayer)
-**** removing audio only quality level when audio+video quality level exists (RadiantMediaPlayer) => closed
+**** https://github.com/dailymotion/hls.js/pull/922[WebVTT support + 608/708 bugfixes] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/919[Empty manifest/level handling] (LEVEL_REMOVED event) (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/920[Improved short segment selection] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/917[Missing keyframe backtracking] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/895[removing audio only quality level when audio+video quality level exists] (RadiantMediaPlayer) => closed
 
 #### testing / coverage
  * didn't have time to play with BrowserStack, moving forward on Travis/Saucelabs connectivity issue
