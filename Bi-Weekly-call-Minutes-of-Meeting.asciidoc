@@ -1,12 +1,63 @@
 # next call
 
- * February 8th 2017, 6PM CET
  * February 22th 2017, 6PM CET
 
 https://github.com/dailymotion/hls.js/wiki/Bridge-Details[Conference Bridge Number]
 
 Participant Access Code: 952637#
 
+# Minutes: February 8th 2017
+
+#### Attendees
+
+ * Dailymotion : Guillaume du Pontavice, Yvan Michel
+ * Akamai :
+ * JWPlayer : 
+ * 
+
+### project update
+Guillaume leaving Dailymotion. will still continue leading hls.js but not as his main activity, during his spare time. productivity will be affected.
+discussing on the best way to continue the project : either keeping 'as it is', under Dailymotion's umbrella or moving it under a community (video-dev). discussion on-going with Dailymotion.
+
+### new releases
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.18[v0.6.18]
+ fix playlist issue and memleak introduced by parsing optimization, decrypt in webworker, Safari green screen, multi audio fixes
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.19[v0.6.19]
+ introduce playhead nudging. bugfix when using playback speed > 1
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.20[v0.6.20]
+fine tune playhead nudging. fix for Opera / Safari
+* https://github.com/dailymotion/hls.js/releases/tag/v0.6.21[v0.6.21]
+small fixes / improvement
+
+=> v0.6 to be moved to maintenance
+
+### PR Reviewed, to be merged in v0.7
+**** https://github.com/dailymotion/hls.js/pull/934[generate several dists] (Dailymotion)
+**** https://github.com/dailymotion/hls.js/pull/922[WebVTT support + 608/708 bugfixes] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/920[Improved short segment selection] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/917[Missing keyframe backtracking] (JWPlayer)
+
+### PR Under Review
+**** https://github.com/dailymotion/hls.js/pull/919[Empty manifest/level handling] (LEVEL_REMOVED event) (JWPlayer)
+
+### Work in progress
+**** https://github.com/dailymotion/hls.js/pull/970[HLS + fmp4 support] (Dailymotion)
+**** https://github.com/dailymotion/hls.js/pull/944[Bundle the library with Webpack] (Dailymotion)
+
+
+### raised issues
+
+#### update on actions from last meeting
+ * Buffer event docs => pending
+ * How to detect when level changes via `FRAG_CHANGED`  => pending
+ * Update error recovery docs to reflect what's used in the demo page  => pending
+ * playback issues on Safari : one fixed, couple remaining => in progress
+ * add credentials for trusted external contributors (starting with one contributor per top companies contributing)
+
+
+#### testing / coverage
+ * improve testing coverages, try to run all streams against main browsers after each commit.
+ * receive one year BrowserStack credentials (manual/automate testing, 2 tokens)
 
 # Minutes: January 18th 2017
 
