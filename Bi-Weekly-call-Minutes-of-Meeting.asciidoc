@@ -11,9 +11,8 @@ Participant Access Code: 952637#
 #### Attendees
 
  * Dailymotion : Guillaume du Pontavice, Yvan Michel
- * Akamai :
- * JWPlayer : 
- * 
+ * Akamai : Dan Sparacio
+ * Radiant Media Player: Arnaud Leyder
 
 ### project update
 Guillaume leaving Dailymotion. will still continue leading hls.js but not as his main activity, during his spare time. productivity will be affected.
@@ -44,7 +43,6 @@ small fixes / improvement
 **** https://github.com/dailymotion/hls.js/pull/970[HLS + fmp4 support] (Dailymotion)
 **** https://github.com/dailymotion/hls.js/pull/944[Bundle the library with Webpack] (Dailymotion)
 
-
 ### raised issues
 
 #### update on actions from last meeting
@@ -53,7 +51,6 @@ small fixes / improvement
  * Update error recovery docs to reflect what's used in the demo page  => pending
  * playback issues on Safari : one fixed, couple remaining => in progress
  * add credentials for trusted external contributors (starting with one contributor per top companies contributing)
-
 
 #### testing / coverage
  * improve testing coverages, try to run all streams against main browsers after each commit.
