@@ -1,10 +1,46 @@
 # next call
 
- * February 22th 2017, 6PM CET
-
+ * March 8th 2017, 6PM CET
 https://github.com/dailymotion/hls.js/wiki/Bridge-Details[Conference Bridge Number]
-
 Participant Access Code: 952637#
+
+# Minutes: February 22th 2017, 6PM CET
+#### Attendees
+
+ * Dailymotion : Guillaume du Pontavice, Yvan Michel
+
+### project update
+still discussing internally on the best way to continue the project : either keeping 'as it is', under Dailymotion's umbrella or moving it under a community (video-dev).
+
+### new releases
+=> v0.6 moving to maintenance
+
+* https://github.com/dailymotion/hls.js/releases/tag/v0.7.0[v0.7.0] prerelease
+**** https://github.com/dailymotion/hls.js/pull/934[generate several dists] (Dailymotion)
+**** https://github.com/dailymotion/hls.js/pull/922[WebVTT support + 608/708 bugfixes] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/920[Improved short segment selection] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/917[Missing keyframe backtracking] (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/970[HLS fMP4, clear stream] (Dailymotion)
+
+
+### PR Under Review
+**** https://github.com/dailymotion/hls.js/pull/919[Empty manifest/level handling] (LEVEL_REMOVED event) (JWPlayer)
+**** https://github.com/dailymotion/hls.js/pull/997[Add support for SAMPLE-AES decryption] (Kaltura)
+
+### Work in progress
+**** https://github.com/dailymotion/hls.js/pull/944[Bundle the library with Webpack] (Dailymotion)
+
+### raised issues
+
+#### update on actions from last meeting
+ * Buffer event docs => pending
+ * How to detect when level changes via `FRAG_CHANGED`  => pending
+ * Update error recovery docs to reflect what's used in the demo page  => pending
+ * playback issues on Safari : one fixed, couple remaining => in progress
+ * add credentials for trusted external contributors (pending on the decision taken by Dailymotion)
+
+#### testing / coverage
+ * need more HLS fMP4 streams, eventually using CENC ClearKey
 
 # Minutes: February 8th 2017
 
