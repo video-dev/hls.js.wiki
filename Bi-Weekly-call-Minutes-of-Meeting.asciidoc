@@ -13,7 +13,7 @@ Participant Access Code: 952637#
 still discussing internally on the best way to continue the project : either keeping 'as it is', under Dailymotion's umbrella or moving it under a community (video-dev).
 
 ### new releases
-=> v0.6 moving to maintenance
+v0.6 moving to maintenance
 
 * https://github.com/dailymotion/hls.js/releases/tag/v0.7.0[v0.7.0] prerelease
 **** https://github.com/dailymotion/hls.js/pull/934[generate several dists] (Dailymotion)
@@ -22,6 +22,9 @@ still discussing internally on the best way to continue the project : either kee
 **** https://github.com/dailymotion/hls.js/pull/917[Missing keyframe backtracking] (JWPlayer)
 **** https://github.com/dailymotion/hls.js/pull/970[HLS fMP4, clear stream] (Dailymotion)
 
+* https://github.com/dailymotion/hls.js/releases/tag/v0.7.1[v0.7.1] 
+**** `#EXT-X-DISCONTINUITY` is not supported anymore in 0.7.0 #984
+**** https://github.com/dailymotion/hls.js/pull/987[add Fragment object in all events fired by demuxer] (Dailymotion)
 
 ### PR Under Review
 **** https://github.com/dailymotion/hls.js/pull/919[Empty manifest/level handling] (LEVEL_REMOVED event) (JWPlayer)
