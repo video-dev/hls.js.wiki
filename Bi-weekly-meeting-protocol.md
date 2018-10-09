@@ -10,7 +10,7 @@ In order to facilitate an organised meeting with possible structure and discussi
 * bi-weekly meeting shall be conducted with presence of a core contributor
 * agenda of meeting will be published before hand in a public location(TBD)
 * do we need a code-of-conduct defined for meetings?
-* meeting minutes shall be documented and published after meeting in [wiki/Bi-Weekly-call-Minutes-of-Meeting](Bi-Weekly-call-Minutes-of-Meeting)
+* meeting minutes shall be documented and published after meeting in a new wiki page
 
 ## Meeting protocol timeline  
 * brief review of last meeting
