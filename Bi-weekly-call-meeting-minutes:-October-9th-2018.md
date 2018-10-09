@@ -39,6 +39,13 @@ Handling of discontinuities within same fragment or TS (without playlist discont
 
 Descope tooling? Subtitle PRs can be removed from 0.11.1 scope
 
+Actionables:
+
+* Look at various long-running issues/PRs (John/Fred)
+* Move functional testing to Browserstack (Stephan)
+* Get more into reviewing (Michael)
+* Progress on subtitle-stream-controller fixes for WebVTT (Oren/Stephan)
+
 
 
 
