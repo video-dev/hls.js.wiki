@@ -45,6 +45,7 @@ Actionables:
 * Move functional testing to Browserstack (Stephan)
 * Get more into reviewing (Michael)
 * Progress on subtitle-stream-controller fixes for WebVTT (Oren/Stephan)
+* Re-define scopes for two next releases (eg. 0.11.1 and 0.11.2 or minor if API additions) (Rob/John/Oren/Stephan)
 
 
 
