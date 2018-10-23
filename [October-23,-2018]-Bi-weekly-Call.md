@@ -9,7 +9,7 @@
     - And a few bugfixes
 - Netlify for making builds in PRs(@johnBartos)
 - Bot for enforcing best practices around issue & pull request templates (check out babel-bot)
-- Update watchdog timer docs to reflect actual behavior
+- Update watchdog timer docs to reflect actual behavior (@anatoly-tenenev)
 - Improve API around switching redundant levels
 - Contribution Guidelines
 
