@@ -2,6 +2,9 @@ h2. Participants
 * John Bartos
 * Dan Sparacio
 * Michael Cunningham
+* Fred
+* Avanashi
+* Jamie Stackhouse
 
 h2. Agenda
 * PR review
